@@ -3,170 +3,109 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Yusei Sasakiのポートフォリオ。AI、Web開発、医療・教育領域のプロジェクトを掲載しています。"
-  />
-  <meta property="og:title" content="Yusei Sasaki | Portfolio" />
-  <meta
-    property="og:description"
-    content="AI、Web開発、医療・教育領域を中心にした開発実績とプロフィール。"
-  />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://yuseisasaki.jp" />
   <title>Yusei Sasaki | Portfolio</title>
+  <meta name="description" content="Yusei Sasakiのポートフォリオ。芝浦工業大学で情報工学を専攻。JapanKYB、Med Graph、Yusei Gamesの制作実績と連絡先。" />
+  <meta property="og:title" content="Yusei Sasaki | Portfolio" />
+  <meta property="og:description" content="Yusei Sasakiのポートフォリオ。芝浦工業大学で情報工学を専攻。JapanKYB、Med Graph、Yusei Gamesの制作実績と連絡先。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yuseisasaki.jp/" />
+  <link rel="canonical" href="https://yuseisasaki.jp/" />
   <link rel="alternate" hreflang="ja" href="https://yuseisasaki.jp/" />
   <link rel="alternate" hreflang="en" href="https://yuseisasaki.jp/en.html" />
-  <link rel="preconnect" href="https://github.com" />
-  <link rel="stylesheet" href="style.css?v=20261114-3" />
+  <link rel="icon" href="assets/ys.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css?v=20261219" />
+  <script src="script.js?v=20261219" defer></script>
 </head>
-<body>
-  <div class="grid-signals" aria-hidden="true"><i></i><i></i><i></i></div>
+<body id="top">
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Yusei Sasaki home">
-      <span class="brand-mark">YS</span>
-      <span>Yusei Sasaki</span>
-    </a>
-    <nav class="nav" aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#contact">Contact</a>
-      <a class="language-link" href="en.html" lang="en">EN</a>
-    </nav>
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="ページ上部へ">
+        <img src="assets/ys.svg" width="52" height="32" alt="YS" />
+      </a>
+      <nav class="nav" aria-label="目次" lang="en">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="languages">
+        <span aria-current="page">JP</span>
+        <a href="en.html" lang="en" hreflang="en" aria-label="English">EN</a>
+      </div>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Information Engineering Student / Developer</p>
-        <h1 id="hero-title">Yusei Sasaki</h1>
-        <ul class="fact-list lead">
-          <li>芝浦工業大学・情報工学</li>
-          <li>Webサービス・AIツールの個人開発</li>
-        </ul>
-        <div class="hero-actions" aria-label="Links">
-          <a class="button primary" href="#work">View Work</a>
-          <a class="button" href="https://github.com/S-Yus" target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </div>
+  <main class="wrap">
+    <section id="about" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name" lang="en">Yusei Sasaki</h1>
+        <p>芝浦工業大学　情報工学</p>
       </div>
-
-      <aside class="profile-panel" aria-label="Profile summary">
-        <img
-          class="avatar"
-          src="assets/profile.jpg"
-          alt="Yusei Sasaki"
-          width="96"
-          height="96"
-        />
+      <img class="portrait" src="assets/profile.webp" width="640" height="640" alt="Yusei Sasaki" fetchpriority="high" />
+      <dl class="facts">
         <div>
-          <p class="profile-name">Yusei Sasaki</p>
-          <p class="profile-text">Tokyo, Japan</p>
+          <dt>Focus</dt>
+          <dd>Webサービス・<wbr>AIツールの個人開発</dd>
         </div>
-        <dl class="facts">
-          <div>
-            <dt>Focus</dt>
-            <dd>AI, Web, Software Engineering</dd>
-          </div>
-          <div>
-            <dt>Stack</dt>
-            <dd>Python, C, Java, LLMs</dd>
-          </div>
-          <div>
-            <dt>Interest</dt>
-            <dd>Distributed systems, automation, agentic AI</dd>
-          </div>
-        </dl>
-      </aside>
+        <div>
+          <dt>Stack</dt>
+          <dd>Python, C, Java, LLMs</dd>
+        </div>
+        <div>
+          <dt>Interests</dt>
+          <dd>分散システム、<wbr>自動化、<wbr>AIエージェント</dd>
+        </div>
+      </dl>
     </section>
 
-    <section id="about" class="section split-section">
-      <div>
-        <p class="section-label">About</p>
-        <h2>関心・活動</h2>
-      </div>
-      <div class="section-body">
-        <ul class="fact-list">
-          <li>分散システム</li>
-          <li>LLM・エージェントAI</li>
-          <li>ソフトウェアによる自動化</li>
-          <li>個人開発：設計・実装・公開</li>
-        </ul>
-      </div>
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title" lang="en">Selected Work</h2>
+      <ul class="projects">
+        <li>
+          <a href="https://japan-kyb.com" target="_blank" rel="noopener noreferrer">
+            <img src="assets/japankyb.webp" width="864" height="480" alt="" />
+            <h3>JapanKYB <span class="arrow" aria-hidden="true"></span></h3>
+            <p>海外開発者向けの日本企業データAPI。法人番号で企業情報を検索・照合。</p>
+            <small lang="en">REST API / MCP</small>
+          </a>
+        </li>
+        <li>
+          <a href="https://med-graph.com" target="_blank" rel="noopener noreferrer">
+            <img src="assets/medgraph.webp" width="864" height="480" alt="" />
+            <h3>Med Graph <span class="arrow" aria-hidden="true"></span></h3>
+            <p>医学部生向けのグラフテンプレート集。レポートや発表に使える図表とRコード。</p>
+            <small lang="en">Medical Education / Web</small>
+          </a>
+        </li>
+        <li>
+          <a href="https://yusei-games.com" target="_blank" rel="noopener noreferrer">
+            <img src="assets/games.webp" width="864" height="480" alt="" />
+            <h3>Yusei Games <span class="arrow" aria-hidden="true"></span></h3>
+            <p>ブロックの形を変えた落ちものパズル「Pentris」「Hexoris」などのブラウザゲーム。</p>
+            <small lang="en">Games / Creative Coding</small>
+          </a>
+        </li>
+      </ul>
     </section>
 
-    <section id="work" class="section">
-      <div class="section-heading">
-        <p class="section-label">Selected Work</p>
-        <h2>公開中のプロジェクト</h2>
-      </div>
-
-      <div class="project-list">
-        <article class="project-card">
-          <div class="project-meta">
-            <span>API / MCP</span>
-            <a href="https://japan-kyb.com/" target="_blank" rel="noopener noreferrer">Visit <span class="visit-arrow" aria-hidden="true">&#8599;</span></a>
-          </div>
-          <h3>JapanKYB</h3>
-          <ul class="fact-list">
-            <li>海外開発者向けの日本企業データAPI</li>
-            <li>法人番号による企業情報の検索・照合</li>
-          </ul>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span>Medical Education / Web</span>
-            <a href="https://med-graph.com" target="_blank" rel="noopener noreferrer">Visit <span class="visit-arrow" aria-hidden="true">&#8599;</span></a>
-          </div>
-          <h3>Med Graph</h3>
-          <ul class="fact-list">
-            <li>医学部生向けのグラフテンプレート集</li>
-            <li>レポート・スライド用の図表素材</li>
-          </ul>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span>Games / Creative Coding</span>
-            <a href="https://yusei-games.com" target="_blank" rel="noopener noreferrer">Visit <span class="visit-arrow" aria-hidden="true">&#8599;</span></a>
-          </div>
-          <h3>Yusei Games</h3>
-          <ul class="fact-list">
-            <li>小規模なブラウザゲーム</li>
-            <li>インタラクションの試作・公開</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-      <div>
-        <p class="section-label">Contact</p>
-        <h2>連絡先</h2>
-      </div>
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" lang="en">Contact</h2>
       <div class="contact-links">
         <a href="mailto:me@yuseisasaki.jp">
-          <span>E-mail</span>
-          me@yuseisasaki.jp
-        </a>
-        <a href="https://x.com/0e01_iasnh?s=11" target="_blank" rel="noopener noreferrer">
-          <span>X</span>
-          x.com/0e01_iasnh
+          <span>E-mail</span> me@yuseisasaki.jp <span class="arrow" aria-hidden="true"></span>
         </a>
         <a href="https://github.com/S-Yus" target="_blank" rel="noopener noreferrer">
-          <span>GitHub</span>
-          github.com/S-Yus
+          <span>GitHub</span> S-Yus <span class="arrow" aria-hidden="true"></span>
+        </a>
+        <a href="https://x.com/0e01_iasnh?s=11" target="_blank" rel="noopener noreferrer">
+          <span>X</span> @0e01_iasnh <span class="arrow" aria-hidden="true"></span>
         </a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>&copy; <span id="year"></span> Yusei Sasaki</p>
+  <footer class="wrap" lang="en">
+    <span>&copy; <span id="year">2026</span> Yusei Sasaki</span>
+    <span>Tokyo, Japan</span>
   </footer>
-
-  <script src="script.js?v=20261114-2"></script>
 </body>
 </html>
